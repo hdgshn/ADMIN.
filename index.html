@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fadi Marzouk - Portfolio</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="lang-switch">
+            <button id="lang-ar" class="active">AR</button>
+            <button id="lang-en">EN</button>
+        </div>
+
+        <header>
+            <span class="logo">MK</span>
+        </header>
+        
+        <div class="ad-unit full-width">
+            <p style="text-align: center; color: #aaa; padding: 10px;">[مكان إعلان AdSense العلوي]</p>
+        </div>
+        <main>
+            <div class="card-grid">
+                <div class="card profile-image">
+                    <img id="profile-img" src="Screenshot_٢٠٢٥١٠١٩-١٦٤٦٠٠.png" alt="Fadi Marzouk Profile Image">
+                    <p class="lang-text" data-ar="الصورة الشخصية" data-en="Profile Image"></p>
+                </div>
+
+                <div class="card profile-info">
+                    <h2 class="lang-text" data-ar="أهلاً، أنا فادي مرزق" data-en="Hello, I'm Fadi Marzouk"></h2>
+                    <p class="lang-text" id="description" 
+                       data-ar="أنا متخصص في البيانات، مطور واجهات وتطبيقات الويب." 
+                       data-en="I am a data specialist, web interfaces, and applications developer."></p>
+                    <h3 class="lang-text" data-ar="التقنيات التي أستخدمها:" data-ar="Technologies I use:"></h3>
+                    <div class="tech-icons">
+                        <i class="fab fa-html5" title="HTML5"></i>
+                        <i class="fab fa-css3-alt" title="CSS3"></i>
+                        <i class="fab fa-js-square" title="JavaScript"></i>
+                        <i class="fab fa-typescript" title="TypeScript"></i>
+                        <i class="fas fa-terminal" title="Terminal / Console"></i>
+                        <i class="fas fa-cog" title="Configuration / Settings"></i>
+                    </div>
+                </div>
+
+                <div class="card contact-card full-width">
+                    <p class="lang-text" data-ar="لمشاهدة جميع أعمالي والتواصل مع المشرف اضغط هنا:" 
+                       data-en="To view all my works and contact the supervisor, click here:"></p>
+                    <a id="whatsapp-link" href="https://wa.me/qr/J4ARFCQVAGB6J1" target="_blank" class="whatsapp-btn lang-text">
+                        <i class="fab fa-whatsapp"></i> 
+                        <span data-ar="اضغط هنا للتواصل عبر واتساب" data-en="Click Here to Contact via WhatsApp">اضغط هنا للتواصل عبر واتساب</span>
+                    </a>
+                </div>
+                
+                <div class="ad-unit full-width">
+                    <p style="text-align: center; color: #aaa; padding: 10px;">[مكان إعلان AdSense السفلي]</p>
+                </div>
+                </div>
+        </main>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
